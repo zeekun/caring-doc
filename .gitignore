@@ -1,0 +1,22 @@
+# Secrets & local configuration
+config.php
+.env
+.env.*
+!.env.example
+
+# Local database / runtime files / logs
+data/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+*.log
+error_log
+php_errorlog
+*.tmp
+
+# Editor / OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

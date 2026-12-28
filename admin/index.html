@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Caring Doc · Clinic Admin</title>
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/fonts.css">
+  <link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body class="admin-body">
+  <!-- Sign in -->
+  <section class="login-screen" id="admin-login" role="main" aria-label="Admin sign in" hidden>
+    <div class="login-card">
+      <img class="login-logo" src="/assets/img/logo.svg" alt="Caring Doc — Women's Health" width="230" height="60">
+      <h1>Clinic admin</h1>
+      <p class="login-lead">Sign in to manage appointments, homepage sections, clinic details, availability, services, the health journal and patient messages.</p>
+      <form id="login-form" novalidate>
+        <div class="a-field">
+          <label for="login-email">Email address</label>
+          <input class="a-input" id="login-email" name="email" type="email" autocomplete="username" required>
+        </div>
+        <div class="a-field">
+          <label for="login-password">Password</label>
+          <input class="a-input" id="login-password" name="password" type="password" autocomplete="current-password" required>
+        </div>
+        <div class="a-form-error" id="login-error" role="alert"></div>
+        <button class="a-btn a-btn--primary a-btn--block" id="login-submit" type="submit">Sign in</button>
+      </form>
+      <p class="login-foot">Authorised clinic staff only. Sessions expire automatically after 8 hours.</p>
+      <a class="login-back" href="/">← Back to website</a>
+    </div>
+  </section>
+
+  <!-- Admin app -->
+  <div class="admin-app" id="admin-app" hidden>
+    <aside class="admin-sidebar" id="admin-sidebar" aria-label="Admin navigation">
+      <a class="a-brand" href="#/dashboard">
+        <img src="/assets/img/logo-mark.svg" alt="" width="38" height="38">
+        <span><strong>caring doc</strong><small>Clinic admin</small></span>
+      </a>
+      <nav class="a-nav" id="admin-nav">
+        <a class="a-nav__item" href="#/dashboard" data-view="dashboard" data-icon="grid">Dashboard</a>
+        <a class="a-nav__item" href="#/appointments" data-view="appointments" data-icon="calendar">Appointments</a>
+        <a class="a-nav__item" href="#/settings" data-view="settings" data-icon="settings">Clinic settings</a>
+        <a class="a-nav__item" href="#/home" data-view="home" data-icon="home">Home page</a>
+        <a class="a-nav__item" href="#/availability" data-view="availability" data-icon="clock">Doctors &amp; availability</a>
+        <a class="a-nav__item" href="#/services" data-view="services" data-icon="layers">Services</a>
+        <a class="a-nav__item" href="#/journal" data-view="journal" data-icon="file">Health journal</a>
+        <a class="a-nav__item" href="#/stories" data-view="stories" data-icon="heart">Patient stories</a>
+        <a class="a-nav__item" href="#/messages" data-view="messages" data-icon="mail">Messages</a>
+        <a class="a-nav__item" href="#/analytics" data-view="analytics" data-icon="chart">Analytics</a>
+        <a class="a-nav__item" href="#/notifications" data-view="notifications" data-icon="send">Notifications</a>
+      </nav>
+      <div class="admin-sidebar__foot">
+        <div class="admin-user">
+          <span class="admin-user__avatar" id="admin-user-initial">A</span>
+          <div><strong id="admin-user-name">Administrator</strong><span id="admin-user-email"></span></div>
+        </div>
+        <button class="a-btn a-btn--ghost-light a-btn--sm a-btn--block" id="admin-logout" type="button">Sign out</button>
+      </div>
+    </aside>
+    <div class="admin-sidebar-backdrop" id="admin-sidebar-backdrop"></div>
+    <div class="admin-shell">
+      <header class="admin-topbar">
+        <div class="admin-topbar__left">
+          <button class="a-icon-btn admin-menu-btn" id="admin-menu-btn" type="button" aria-label="Open navigation" aria-controls="admin-sidebar" aria-expanded="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+          <div>
+            <p class="admin-topbar__kicker" id="admin-page-kicker">Overview</p>
+            <h1 id="admin-page-title">Dashboard</h1>
+          </div>
+        </div>
+        <div class="admin-topbar__actions">
+          <span class="admin-live-dot" title="Connected"></span>
+          <a class="a-btn a-btn--outline a-btn--sm" href="/" target="_blank" rel="noopener">View website ↗</a>
+        </div>
+      </header>
+      <main class="admin-main" id="admin-main" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div id="admin-modal-root"></div>
+  <div id="admin-toast-root" class="admin-toast-root" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="/assets/vendor/jquery-3.7.1.min.js"></script>
+  <script src="/admin/admin.js"></script>
+</body>
+</html>

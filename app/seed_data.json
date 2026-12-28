@@ -1,0 +1,592 @@
+{
+ "services": [
+  {
+   "slug": "well-woman-exams",
+   "title": "Well-Woman Exams",
+   "category": "gynaecology",
+   "catLabel": "Gynaecology",
+   "icon": "calendarCheck",
+   "tint": "sage",
+   "durationMin": 45,
+   "featured": 1,
+   "sortOrder": 10,
+   "summary": "A calm, unhurried check-up covering your gynaecological, breast and general health — with time to talk through anything on your mind.",
+   "description": "A well-woman exam is a chance to check in on your health when nothing is wrong — and to get answers when something feels off. Your doctor will take a full history, discuss any symptoms or concerns, and recommend only the examinations and screening tests that are appropriate for your age, history and preferences.\n\nIf you would prefer a chaperone, need extra time or want to pause at any point, just tell us. Nothing happens without your consent.",
+   "includes": [
+    "Gynaecological examination and Pap smear where appropriate",
+    "Breast awareness and general health review",
+    "A personalised screening plan for your age and history"
+   ],
+   "note": null,
+   "seoTitle": "Well-Woman Exams in Jumeirah, Dubai | Caring Doc",
+   "seoDescription": "Unhurried well-woman exams in Jumeirah, Dubai: gynaecological check-up, cervical screening and a personalised plan from a licensed doctor."
+  },
+  {
+   "slug": "contraception-family-planning",
+   "title": "Contraception & Family Planning",
+   "category": "gynaecology",
+   "catLabel": "Gynaecology",
+   "icon": "leaf",
+   "tint": "clay",
+   "durationMin": 30,
+   "featured": 1,
+   "sortOrder": 20,
+   "summary": "Evidence-based guidance to find a method that fits your body, your health and your life — including emergency contraception.",
+   "description": "There is no single \"best\" contraception — only the method that works for your health, preferences and life. We'll talk through effectiveness, side effects, privacy and convenience, including options you can start today and methods that are easy to stop.\n\nIf you need emergency contraception, we can advise you quickly and confidentially.",
+   "includes": [
+    "A review of pill, patch, ring, injection, implant and IUD options",
+    "Prescriptions, fitting and practical starting advice where suitable",
+    "Emergency contraception and ongoing follow-up"
+   ],
+   "note": null,
+   "seoTitle": "Contraception & Family Planning in Dubai | Caring Doc",
+   "seoDescription": "Confidential contraception counselling in Jumeirah, Dubai. Compare pill, implant, IUD and emergency contraception options with a licensed doctor."
+  },
+  {
+   "slug": "menopause-hormone-health",
+   "title": "Menopause & Hormone Health",
+   "category": "gynaecology",
+   "catLabel": "Gynaecology",
+   "icon": "sparkles",
+   "tint": "gold",
+   "durationMin": 45,
+   "featured": 1,
+   "sortOrder": 30,
+   "summary": "Specialist support through perimenopause and menopause, plus PCOS and endometriosis care — from symptom relief to long-term health.",
+   "description": "Perimenopause and menopause can affect sleep, mood, energy, skin, bladder health and more — and no two experiences are the same. Our consultations make space to review your symptoms properly, explain what is happening and discuss hormone therapy and non-hormonal options in plain language.\n\nWe also support PCOS, endometriosis and long-term bone and heart health, with a plan that is reviewed with you over time.",
+   "includes": [
+    "A full symptom and health history review",
+    "Hormone therapy and non-hormonal options explained",
+    "Bone, heart and pelvic health planning"
+   ],
+   "note": null,
+   "seoTitle": "Menopause & Hormone Health in Dubai | Caring Doc",
+   "seoDescription": "Specialist perimenopause, menopause, PCOS and endometriosis care in Jumeirah, Dubai. Evidence-based symptom relief and long-term health planning."
+  },
+  {
+   "slug": "fertility-preconception",
+   "title": "Fertility & Preconception",
+   "category": "pregnancy",
+   "catLabel": "Pregnancy & Options",
+   "icon": "sprout",
+   "tint": "sage",
+   "durationMin": 45,
+   "featured": 0,
+   "sortOrder": 40,
+   "summary": "Thoughtful preparation for pregnancy and early investigation of fertility concerns, for individuals and couples, at your pace.",
+   "description": "Whether you are thinking about pregnancy in the near future or starting to investigate why it hasn't happened yet, we begin with a thorough review of your health, cycle and medical history.\n\nFrom there we can arrange appropriate early tests for you or your partner, explain clearly what the results mean and discuss what to consider next — without pressure or false promises.",
+   "includes": [
+    "Preconception health and medication review",
+    "Cycle, ovulation and timing guidance",
+    "Initial fertility assessment and referral pathway"
+   ],
+   "note": null,
+   "seoTitle": "Fertility & Preconception Care in Dubai | Caring Doc",
+   "seoDescription": "Preconception planning and early fertility assessment for individuals and couples at Caring Doc in Jumeirah, Dubai."
+  },
+  {
+   "slug": "pregnancy-options-counselling",
+   "title": "Pregnancy Options Counselling",
+   "category": "pregnancy",
+   "catLabel": "Pregnancy & Options",
+   "icon": "messageCircle",
+   "tint": "clay",
+   "durationMin": 60,
+   "featured": 1,
+   "sortOrder": 50,
+   "summary": "A private, non-directive conversation about your pregnancy, your choices and the support available — whatever you decide.",
+   "description": "Finding out you are pregnant when it wasn't planned can bring up many feelings at once. This consultation is a private, unhurried space to talk through your circumstances and all the options available to you under UAE law — without pressure, judgement or a decision expected on the day.\n\nWe can also discuss practical support and referrals to trusted counsellors or services, so you feel supported whatever you choose.",
+   "includes": [
+    "All options explained clearly and without pressure",
+    "Time for questions, with no decision expected on the day",
+    "Practical, emotional and referral support planning"
+   ],
+   "note": null,
+   "seoTitle": "Pregnancy Options Counselling in Dubai | Caring Doc",
+   "seoDescription": "Private, non-judgemental pregnancy options counselling in Jumeirah, Dubai. Understand your choices and the support available under UAE law."
+  },
+  {
+   "slug": "medical-abortion-care",
+   "title": "Medical Abortion Care",
+   "category": "pregnancy",
+   "catLabel": "Pregnancy & Options",
+   "icon": "heartPulse",
+   "tint": "sage",
+   "durationMin": 90,
+   "featured": 1,
+   "sortOrder": 60,
+   "summary": "Doctor-supervised medication abortion using the mifepristone–misoprostol protocol, where permitted under UAE law, with close follow-up.",
+   "description": "Where UAE law permits, medical abortion uses two medicines — mifepristone and misoprostol — under direct doctor supervision. Before treatment we confirm eligibility with an assessment and ultrasound, explain exactly what to expect and give you clear instructions, pain relief and warning signs to watch for.\n\nA follow-up visit confirms completion and checks your wellbeing. Care is only provided within the legal circumstances and approval process that apply in the UAE.",
+   "includes": [
+    "Assessment, ultrasound and eligibility check",
+    "Medication plan, pain relief and clear warning signs",
+    "Follow-up to confirm completion and wellbeing"
+   ],
+   "note": "Only available within the circumstances permitted by UAE law, following assessment and approval. Your doctor will explain what applies to you.",
+   "seoTitle": "Medical Abortion Care in Dubai | Caring Doc",
+   "seoDescription": "Doctor-supervised medical abortion care in Jumeirah, Dubai, only where permitted under UAE law, with assessment, follow-up and confidential support."
+  },
+  {
+   "slug": "procedural-abortion-care",
+   "title": "Procedure-Based Abortion Care",
+   "category": "pregnancy",
+   "catLabel": "Pregnancy & Options",
+   "icon": "plus",
+   "tint": "clay",
+   "durationMin": 150,
+   "featured": 0,
+   "sortOrder": 70,
+   "summary": "In-clinic care for patients who prefer or require a procedure, delivered within UAE legal limits with sensitive, private aftercare.",
+   "description": "For patients who prefer or need an in-clinic procedure, and where UAE law permits, our team provides sensitive care in a private setting. We begin with a full pre-procedure assessment and anaesthesia planning, explain every stage and give you a written aftercare plan.\n\nA follow-up appointment and aftercare guidance are included so you know what to expect as you recover.",
+   "includes": [
+    "Pre-procedure assessment and anaesthesia planning",
+    "Doctor-performed procedure in a private setting",
+    "Recovery support and an at-home aftercare plan"
+   ],
+   "note": "Only available where legally permitted in the UAE and after the required approval. We will guide you through every step.",
+   "seoTitle": "Procedure-Based Abortion Care in Dubai | Caring Doc",
+   "seoDescription": "Private, doctor-led in-clinic abortion care in Jumeirah, Dubai, only where permitted by UAE law, with aftercare and follow-up support."
+  },
+  {
+   "slug": "sti-screening",
+   "title": "STI Screening & Sexual Health",
+   "category": "sexual",
+   "catLabel": "Sexual Health",
+   "icon": "testTube",
+   "tint": "gold",
+   "durationMin": 30,
+   "featured": 0,
+   "sortOrder": 80,
+   "summary": "Discreet testing, treatment and advice for sexually transmitted infections — with clear explanations and results handled confidentially.",
+   "description": "Sexual health is part of overall health, and testing should be straightforward and discreet. After a confidential risk assessment, your doctor will recommend a screening panel suited to your history and explain how results are shared.\n\nIf treatment is needed, we can prescribe it and support you with partner notification guidance, without judgement.",
+   "includes": [
+    "Confidential sexual health history and risk review",
+    "Comprehensive screening panel with discreet results",
+    "Treatment, partner guidance and follow-up"
+   ],
+   "note": null,
+   "seoTitle": "STI Screening & Sexual Health in Dubai | Caring Doc",
+   "seoDescription": "Confidential STI screening, treatment and sexual health advice in Jumeirah, Dubai. Discreet testing with clear, private results."
+  },
+  {
+   "slug": "post-abortion-aftercare",
+   "title": "Post-Abortion & Recovery Care",
+   "category": "aftercare",
+   "catLabel": "Virtual & Aftercare",
+   "icon": "sunrise",
+   "tint": "sage",
+   "durationMin": 30,
+   "featured": 0,
+   "sortOrder": 90,
+   "summary": "Non-judgemental follow-up after a medical or surgical abortion — whether you were cared for at Caring Doc or somewhere else.",
+   "description": "Good aftercare matters, whether your abortion was with us or elsewhere. We check your physical recovery, answer questions about bleeding, pain, fertility and contraception, and make space to talk about how you are feeling.\n\nWhen emotional support would help, we can refer you to trusted counselling services.",
+   "includes": [
+    "Recovery check and symptom review",
+    "Contraception and future pregnancy planning",
+    "Emotional support and counselling referral"
+   ],
+   "note": null,
+   "seoTitle": "Post-Abortion & Recovery Care in Dubai | Caring Doc",
+   "seoDescription": "Compassionate, non-judgemental follow-up after abortion in Dubai: recovery checks, contraception planning and emotional support referrals."
+  },
+  {
+   "slug": "telehealth-consultations",
+   "title": "Telehealth Consultations",
+   "category": "aftercare",
+   "catLabel": "Virtual & Aftercare",
+   "icon": "video",
+   "tint": "clay",
+   "durationMin": 30,
+   "featured": 1,
+   "sortOrder": 100,
+   "summary": "A private video appointment from wherever you feel most comfortable — for new concerns, results, prescriptions or follow-up care.",
+   "description": "A private video appointment lets you speak with a licensed doctor from home for concerns that don't need a physical examination. Telehealth works well for reviewing results, discussing contraception or menopause, going over pregnancy options, arranging prescriptions where appropriate and following up after a procedure.\n\nIf you need an examination or scan, we'll help you arrange a clinic visit instead.",
+   "includes": [
+    "Secure video consultation with a licensed doctor",
+    "Prescriptions and referrals where clinically appropriate",
+    "A written next-step plan after your call"
+   ],
+   "note": "Not suitable for medical emergencies or concerns that need an in-person examination. We will advise if a clinic visit is needed.",
+   "seoTitle": "Telehealth Consultations in Dubai | Caring Doc",
+   "seoDescription": "Private telehealth consultations with a licensed doctor for contraception, menopause, results, pregnancy options and follow-up care across the UAE."
+  }
+ ],
+ "doctors": [
+  {
+   "slug": "emma-hartley",
+   "name": "Dr. Emma Hartley",
+   "role": "Medical Director · Gynaecology",
+   "focus": "Gynaecology",
+   "credentials": "MBBS, MRCOG",
+   "languages": "English, Arabic",
+   "img": "/assets/img/team-emma.jpg",
+   "bio": "Leads our clinical team with a special interest in general gynaecology, abnormal bleeding and respectful, shared decision-making.",
+   "isSample": 1,
+   "sortOrder": 10,
+   "services": {
+    "well-woman-exams": {
+     "inClinic": 1,
+     "telehealth": 0
+    },
+    "contraception-family-planning": {
+     "inClinic": 1,
+     "telehealth": 1
+    },
+    "menopause-hormone-health": {
+     "inClinic": 1,
+     "telehealth": 1
+    },
+    "fertility-preconception": {
+     "inClinic": 1,
+     "telehealth": 1
+    },
+    "pregnancy-options-counselling": {
+     "inClinic": 1,
+     "telehealth": 1
+    },
+    "medical-abortion-care": {
+     "inClinic": 1,
+     "telehealth": 0
+    },
+    "procedural-abortion-care": {
+     "inClinic": 1,
+     "telehealth": 0
+    },
+    "post-abortion-aftercare": {
+     "inClinic": 1,
+     "telehealth": 1
+    },
+    "telehealth-consultations": {
+     "inClinic": 0,
+     "telehealth": 1
+    }
+   },
+   "schedule": {
+    "1": [
+     "09:00",
+     "17:00"
+    ],
+    "2": [
+     "09:00",
+     "17:00"
+    ],
+    "3": [
+     "09:00",
+     "17:00"
+    ],
+    "4": [
+     "09:00",
+     "17:00"
+    ],
+    "5": [
+     "09:00",
+     "17:00"
+    ],
+    "6": [
+     "09:00",
+     "13:00"
+    ]
+   }
+  },
+  {
+   "slug": "amara-okafor",
+   "name": "Dr. Amara Okafor",
+   "role": "Consultant · Menopause & Hormonal Health",
+   "focus": "Menopause care",
+   "credentials": "MBBS, MRCOG",
+   "languages": "English, French",
+   "img": "/assets/img/team-amara.jpg",
+   "bio": "Helps patients navigate perimenopause, menopause, PCOS and endometriosis with clear explanations and evidence-based plans.",
+   "isSample": 1,
+   "sortOrder": 20,
+   "services": {
+    "well-woman-exams": {
+     "inClinic": 1,
+     "telehealth": 0
+    },
+    "contraception-family-planning": {
+     "inClinic": 1,
+     "telehealth": 1
+    },
+    "menopause-hormone-health": {
+     "inClinic": 1,
+     "telehealth": 1
+    },
+    "fertility-preconception": {
+     "inClinic": 1,
+     "telehealth": 1
+    },
+    "sti-screening": {
+     "inClinic": 1,
+     "telehealth": 0
+    },
+    "post-abortion-aftercare": {
+     "inClinic": 1,
+     "telehealth": 1
+    },
+    "telehealth-consultations": {
+     "inClinic": 0,
+     "telehealth": 1
+    }
+   },
+   "schedule": {
+    "1": [
+     "10:00",
+     "18:00"
+    ],
+    "2": [
+     "10:00",
+     "16:00"
+    ],
+    "3": [
+     "10:00",
+     "18:00"
+    ],
+    "4": [
+     "10:00",
+     "16:00"
+    ],
+    "5": [
+     "10:00",
+     "18:00"
+    ],
+    "6": [
+     "10:00",
+     "14:00"
+    ]
+   }
+  },
+  {
+   "slug": "mei-chen",
+   "name": "Dr. Mei Chen",
+   "role": "Consultant · Fertility & Reproductive Health",
+   "focus": "Fertility",
+   "credentials": "MBBS, MMed (Obstetrics & Gynaecology)",
+   "languages": "English, Mandarin",
+   "img": "/assets/img/team-mei.jpg",
+   "bio": "Supports preconception planning, early fertility assessment and reproductive health decisions at every stage.",
+   "isSample": 1,
+   "sortOrder": 30,
+   "services": {
+    "well-woman-exams": {
+     "inClinic": 1,
+     "telehealth": 0
+    },
+    "contraception-family-planning": {
+     "inClinic": 1,
+     "telehealth": 1
+    },
+    "menopause-hormone-health": {
+     "inClinic": 1,
+     "telehealth": 1
+    },
+    "fertility-preconception": {
+     "inClinic": 1,
+     "telehealth": 1
+    },
+    "pregnancy-options-counselling": {
+     "inClinic": 1,
+     "telehealth": 1
+    },
+    "post-abortion-aftercare": {
+     "inClinic": 1,
+     "telehealth": 1
+    },
+    "telehealth-consultations": {
+     "inClinic": 0,
+     "telehealth": 1
+    }
+   },
+   "schedule": {
+    "1": [
+     "09:00",
+     "16:00"
+    ],
+    "2": [
+     "09:00",
+     "16:00"
+    ],
+    "3": [
+     "09:00",
+     "16:00"
+    ],
+    "4": [
+     "09:00",
+     "16:00"
+    ],
+    "6": [
+     "09:00",
+     "13:00"
+    ]
+   }
+  },
+  {
+   "slug": "sofia-reyes",
+   "name": "Dr. Sofia Reyes",
+   "role": "Family Medicine · Sexual Health",
+   "focus": "Sexual health",
+   "credentials": "MBBS, DFSRH",
+   "languages": "English, Spanish, Arabic",
+   "img": "/assets/img/team-sofia.jpg",
+   "bio": "Provides confidential STI screening, contraception and sexual health care with a direct, non-judgemental approach.",
+   "isSample": 1,
+   "sortOrder": 40,
+   "services": {
+    "well-woman-exams": {
+     "inClinic": 1,
+     "telehealth": 0
+    },
+    "contraception-family-planning": {
+     "inClinic": 1,
+     "telehealth": 1
+    },
+    "sti-screening": {
+     "inClinic": 1,
+     "telehealth": 0
+    },
+    "pregnancy-options-counselling": {
+     "inClinic": 1,
+     "telehealth": 1
+    },
+    "medical-abortion-care": {
+     "inClinic": 1,
+     "telehealth": 0
+    },
+    "procedural-abortion-care": {
+     "inClinic": 1,
+     "telehealth": 0
+    },
+    "post-abortion-aftercare": {
+     "inClinic": 1,
+     "telehealth": 1
+    },
+    "telehealth-consultations": {
+     "inClinic": 0,
+     "telehealth": 1
+    }
+   },
+   "schedule": {
+    "1": [
+     "10:00",
+     "18:00"
+    ],
+    "2": [
+     "10:00",
+     "18:00"
+    ],
+    "3": [
+     "10:00",
+     "18:00"
+    ],
+    "4": [
+     "10:00",
+     "18:00"
+    ],
+    "5": [
+     "10:00",
+     "18:00"
+    ],
+    "6": [
+     "10:00",
+     "14:00"
+    ]
+   }
+  }
+ ],
+ "testimonials": [
+  {
+   "initial": "R",
+   "patientLabel": "R.M. · Dubai",
+   "serviceLabel": "Well-woman consultation",
+   "quote": "I arrived nervous and left feeling like I had finally been listened to. Nothing was rushed, and every question was answered in plain language.",
+   "isVerified": 0,
+   "consentReference": "",
+   "sortOrder": 10
+  },
+  {
+   "initial": "S",
+   "patientLabel": "S.A. · Abu Dhabi",
+   "serviceLabel": "Pregnancy options counselling",
+   "quote": "The team explained my options without any pressure. I never once felt judged, and the privacy was exactly as promised.",
+   "isVerified": 0,
+   "consentReference": "",
+   "sortOrder": 20
+  },
+  {
+   "initial": "L",
+   "patientLabel": "L.K. · Sharjah",
+   "serviceLabel": "Aftercare follow-up",
+   "quote": "Even after my appointment, the follow-up was there when I needed it. That continuity made all the difference to my recovery.",
+   "isVerified": 0,
+   "consentReference": "",
+   "sortOrder": 30
+  }
+ ],
+ "articles": [
+  {
+   "slug": "your-first-well-woman-exam",
+   "title": "Your first well-woman exam: what to expect",
+   "category": "Gynaecology",
+   "excerpt": "A calm, practical guide to what happens at a well-woman check-up — and how to make the appointment feel more comfortable.",
+   "coverImage": "/assets/img/approach-doctor.jpg",
+   "author": "Caring Doc Medical Team",
+   "status": "published",
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "seoTitle": "Your First Well-Woman Exam: What to Expect | Caring Doc",
+   "seoDescription": "What happens at a well-woman exam, how to prepare and how to make your first gynaecology appointment feel more comfortable.",
+   "contentMd": "A well-woman exam is a routine health check focused on your gynaecological and general wellbeing. It is not only for people with symptoms — it is also a chance to ask questions, review screening and build a relationship with a doctor you trust.\n\n> This article is general information, not medical advice. Your doctor will recommend what is appropriate for your individual health.\n\n## What happens during the appointment?\n\nEvery visit begins with a conversation. Your doctor will ask about your periods, contraceptive needs, medical history, family history and any symptoms or worries. If you are due for cervical screening or another test, they will explain why it is recommended and what it involves before anything happens.\n\nYou are always in control. You can ask for a chaperone, pause at any point or decline any part of the examination. A good clinician will never make you feel rushed or judged.\n\n## How to prepare\n\n- Bring a list of medicines and supplements you take.\n- Note the first day of your last period and any symptoms you want to discuss.\n- Bring previous results or scans if you have them.\n- Write down your questions — it is easy to forget them in the room.\n\n## Screening is personal\n\nCervical screening, breast awareness checks and blood tests are not one-size-fits-all. Your age, history and preferences all matter. If you are unsure whether you need a particular test, ask. Understanding the reason behind a test helps you make a genuinely informed choice.\n\n## When to book sooner\n\nBook an appointment if you notice bleeding between periods or after sex, bleeding after menopause, a new lump, pelvic pain that is worsening, unusual discharge or any symptom that worries you. Most changes turn out to be treatable and harmless, but it is always better to have them checked.\n\nReady to book? Our care team can help you choose the right doctor and appointment length."
+  },
+  {
+   "slug": "contraception-options-explained",
+   "title": "Contraception options: finding the method that fits you",
+   "category": "Contraception",
+   "excerpt": "From the pill and implant to IUDs and emergency contraception — a clear overview of how different methods work and what to discuss with your doctor.",
+   "coverImage": "/assets/img/hero-consultation.jpg",
+   "author": "Caring Doc Medical Team",
+   "status": "published",
+   "publishedAt": "2026-12-10T08:00:00.000Z",
+   "seoTitle": "Contraception Options Explained | Caring Doc Dubai",
+   "seoDescription": "Compare common contraception methods, effectiveness, side effects and emergency contraception, and learn what to discuss with your doctor.",
+   "contentMd": "There is no single \"best\" contraception. The right method depends on your health, your preferences, how you feel about hormones, how often you want to think about it and whether you may want children in the future.\n\n> This article is general information, not medical advice. A consultation can help you weigh the options for your own health history.\n\n## Hormonal methods\n\n**Combined hormonal contraception** (the pill, patch or ring) contains oestrogen and progestogen. It is convenient and can make periods lighter or more regular, but it is not suitable for everyone — for example, some people with certain migraines, blood-clotting risks or high blood pressure.\n\n**Progestogen-only methods** include the mini-pill, the implant, the injection and the hormonal IUD. They avoid oestrogen and suit many people who cannot use combined methods. Bleeding patterns can change, especially in the first few months.\n\n## Long-acting reversible contraception\n\nThe **implant** and **IUDs** (hormonal or copper) are among the most effective reversible methods because there is nothing to remember each day. A small procedure is needed to place them, and they can be removed if you decide to stop.\n\n## Barrier methods and emergency contraception\n\nCondoms are the only method that also reduces the risk of sexually transmitted infections, so they are often used alongside another method. Emergency contraception can be used after unprotected sex or contraceptive failure, and the sooner it is taken, the more effective it tends to be. We can discuss levonorgestrel and ulipristal options and whether an IUD may be suitable for you.\n\n## Questions worth asking\n\n- How effective is this method with typical use?\n- What side effects might I notice, and how long do they last?\n- Can I start it today? How do I stop it if I want to?\n- Does it interact with any medicines or health conditions I have?\n- Would it affect my periods or future fertility?\n\nBring your questions to your appointment. The best method is one that works for your life — and you are allowed to change your mind."
+  },
+  {
+   "slug": "perimenopause-and-menopause-support",
+   "title": "Perimenopause and menopause: when to seek support",
+   "category": "Menopause",
+   "excerpt": "Hot flushes are only part of the story. Learn how perimenopause can affect sleep, mood and energy — and what modern support can look like.",
+   "coverImage": "/assets/img/consultation-close.jpg",
+   "author": "Caring Doc Medical Team",
+   "status": "published",
+   "publishedAt": "2026-12-02T08:00:00.000Z",
+   "seoTitle": "Perimenopause & Menopause Support | Caring Doc Dubai",
+   "seoDescription": "Understand perimenopause and menopause symptoms, hormone therapy and non-hormonal options, and when to see a doctor.",
+   "contentMd": "Menopause is the point in time after twelve months without a period, usually between the ages of 45 and 55. Perimenopause is the transition leading up to it — and for many people, that transition is when symptoms are most noticeable.\n\n> This article is general information, not medical advice. Symptoms should be assessed by a qualified clinician.\n\n## More than hot flushes\n\nChanging hormone levels can affect far more than temperature. Common experiences include:\n\n- Irregular or heavier periods\n- Disturbed sleep and night sweats\n- Mood changes, irritability or anxiety\n- Brain fog and difficulty concentrating\n- Vaginal dryness, discomfort during sex or recurrent urinary symptoms\n- Joint aches and changes in skin or hair\n\nBecause these symptoms can overlap with other conditions — including thyroid problems, anaemia or depression — a proper review matters.\n\n## What support can include\n\nYour doctor may recommend lifestyle adjustments, non-hormonal medicines for specific symptoms, or hormone replacement therapy (HRT). HRT can be taken in different forms and doses, and for many people it is safe and effective when prescribed after an individual assessment. Vaginal oestrogen, for example, can help local dryness and discomfort even if you prefer not to use systemic HRT.\n\nThere is no single timeline for stopping treatment. Decisions should be reviewed together as your symptoms and health change.\n\n## When to book sooner\n\nSee a doctor if you have bleeding after menopause, bleeding between periods, bleeding after sex, symptoms that are significantly affecting your daily life, or if you are unsure whether your symptoms are related to menopause. You do not need to \"just put up with it\" — support is available."
+  },
+  {
+   "slug": "pregnancy-options-counselling",
+   "title": "Pregnancy options counselling: a private space to think",
+   "category": "Pregnancy options",
+   "excerpt": "An unplanned pregnancy can raise many questions at once. Here is what confidential, non-directive options counselling offers.",
+   "coverImage": "/assets/img/clinic-lounge.jpg",
+   "author": "Caring Doc Medical Team",
+   "status": "published",
+   "publishedAt": "2026-11-24T08:00:00.000Z",
+   "seoTitle": "Pregnancy Options Counselling in Dubai | Caring Doc",
+   "seoDescription": "What confidential pregnancy options counselling involves, the choices available under UAE law and how to access non-judgemental support.",
+   "contentMd": "If you have just found out you are pregnant and it was not planned, you may be feeling calm one minute and overwhelmed the next. You do not have to have all the answers before you speak to someone.\n\n> This article is general information, not medical advice. In the UAE, termination is only permitted in specific circumstances defined by law and subject to health authority approval. A doctor can explain what applies to you.\n\n## What options counselling is\n\nOptions counselling is a confidential conversation with a trained clinician who explains the choices available to you — parenting, adoption or, where legally permitted, termination — without steering you towards a particular decision. It is not a test, an examination or a commitment to any treatment.\n\n## What we discuss\n\n- Confirming the pregnancy and how many weeks along you are, if you wish to know\n- Your health, circumstances and what support you have around you\n- What each option would involve in practical terms\n- The legal and clinical framework in the UAE\n- Emotional support and referrals to trusted counsellors or services\n\nYou are welcome to bring one companion or come alone. You can ask questions more than once, take time to think and come back for another conversation.\n\n## Looking after yourself in the meantime\n\nTry to speak with someone you trust, avoid searching for alarming or inaccurate information online, and be gentle with yourself. If you feel unsafe or have thoughts of harming yourself, contact your doctor or local emergency services straight away.\n\nTo arrange a private conversation, contact our care team or book a pregnancy options consultation."
+  },
+  {
+   "slug": "preparing-for-a-telehealth-consultation",
+   "title": "How to get the most from a telehealth consultation",
+   "category": "Telehealth",
+   "excerpt": "Privacy, preparation and practical tips for a calm, useful video appointment with your doctor.",
+   "coverImage": "/assets/img/clinic-lounge-2.jpg",
+   "author": "Caring Doc Medical Team",
+   "status": "published",
+   "publishedAt": "2026-11-14T08:00:00.000Z",
+   "seoTitle": "Preparing for a Telehealth Consultation | Caring Doc Dubai",
+   "seoDescription": "Practical tips for a private, productive video consultation with your doctor — what to prepare and when an in-person visit is needed.",
+   "contentMd": "Telehealth consultations make it easier to get advice from a doctor you trust without travelling. They work best for conversations that do not require a physical examination — such as reviewing test results, discussing contraception or menopause symptoms, or following up after a procedure.\n\n> This article is general information, not medical advice. Telehealth is not suitable for medical emergencies.\n\n## Before your appointment\n\n- Find a quiet, private space where you feel comfortable speaking freely.\n- Use headphones if you might be overheard.\n- Have a list of your medicines, allergies and relevant test results nearby.\n- Write down your top two or three questions so they do not get lost.\n- Check your connection and join a few minutes early.\n\n## What can be handled virtually?\n\nMany concerns can be discussed safely by video. Your doctor may ask you to show a recent report, describe symptoms in detail or send a photo through a secure channel if appropriate. If you need an examination, scan or swab, they will explain why and help you arrange an in-person visit.\n\n## What cannot\n\nSeek urgent in-person care for severe pain, heavy bleeding, chest pain, difficulty breathing, fainting or any symptom that feels emergency-level. In the UAE, call 998 for an ambulance.\n\n## Privacy matters\n\nUse a secure platform and avoid discussing sensitive medical details over ordinary social media or personal email. At Caring Doc, we use a private video link and keep your consultation notes confidential, just as we would for an in-person visit.\n\nReady to speak with a doctor from home? Book a telehealth consultation and choose a time that suits you."
+  }
+ ]
+}

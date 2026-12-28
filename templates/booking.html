@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book an Appointment | Caring Doc Dubai</title>
+  <meta name="description" content="Book a real available time with a Caring Doc doctor in Jumeirah, Dubai. Instant confirmation for private in-clinic and telehealth appointments.">
+  <meta name="theme-color" content="#174C45">
+  <meta property="og:title" content="Book an Appointment | Caring Doc Dubai">
+  <meta property="og:description" content="Book a real available time with a Caring Doc doctor in Jumeirah, Dubai. Instant confirmation for private in-clinic and telehealth appointments.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Caring Doc">
+  <meta property="og:url" content="__BASE_URL__/booking.html">
+  <meta property="og:image" content="__BASE_URL__/assets/img/clinic-lounge-2.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Book an Appointment | Caring Doc Dubai">
+  <meta name="twitter:description" content="Request a private in-clinic or telehealth appointment at Caring Doc in Jumeirah, Dubai. A simple, confidential 3-step booking request.">
+  <meta name="twitter:image" content="__BASE_URL__/assets/img/clinic-lounge-2.jpg">
+  <link rel="canonical" href="__BASE_URL__/booking.html">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body class="page-booking">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- @site-header:start -->
+  <!-- @site-header:end -->
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>
+          <span aria-current="page">Book an appointment</span>
+        </nav>
+        <p class="eyebrow hero-anim">Appointments</p>
+        <h1 class="page-hero__title hero-anim" style="--d:.08s">Book your <em>visit</em>.</h1>
+        <p class="page-hero__lead hero-anim" style="--d:.16s">Choose a service, how you'd like to be seen and a real available time. Your appointment is confirmed instantly and the details are emailed to you — privately.</p>
+        <ul class="page-hero__meta hero-anim" style="--d:.22s">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><path d="M12 14.5v2.5"/></svg>Private &amp; confidential</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M16 3v4M8 3v4M3 10h18"/><path d="m9 15.5 2 2 4-4"/></svg>Live doctor availability</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg>Instant confirmation</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container booking-layout">
+        <div class="booking-card" id="booking-card">
+          <div class="booking-progress js-booking-progress">
+            <div class="booking-progress__top">
+              <span class="booking-progress__label js-step-label">Step 1 of 3 · Your care</span>
+              <span class="booking-progress__fraction js-step-fraction">1 / 3</span>
+            </div>
+            <div class="booking-steps" aria-hidden="true">
+              <div class="booking-step-dot is-active" data-step-dot="1"><span class="booking-step-dot__bar"></span><span>Your care</span></div>
+              <div class="booking-step-dot" data-step-dot="2"><span class="booking-step-dot__bar"></span><span>Date &amp; details</span></div>
+              <div class="booking-step-dot" data-step-dot="3"><span class="booking-step-dot__bar"></span><span>Review &amp; confirm</span></div>
+            </div>
+          </div>
+
+          <form id="booking-form" novalidate>
+            <input type="text" name="website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <input type="hidden" name="formToken" value="">
+
+            <!-- STEP 1 -->
+            <section class="booking-step is-active" data-step="1" aria-labelledby="booking-title-1">
+              <div class="booking-step__head">
+                <span class="booking-step__kicker">Step 01</span>
+                <h2 id="booking-title-1" tabindex="-1">What can we help with?</h2>
+                <p>Choose a service and how you'd like to be seen. We'll then show you real times that are open in the diary.</p>
+              </div>
+              <div class="booking-fields">
+                <div class="form-status js-step1-status" role="alert" aria-live="assertive"></div>
+
+                <div class="form-field">
+                  <label for="b-service">Service</label>
+                  <select class="select" id="b-service" name="service" required aria-describedby="b-service-error">
+                    <option value="">Select a service</option>
+                    <!-- @booking-services:start -->
+                    <optgroup label="Gynaecology">
+                      <option value="well-woman-exams">Well-Woman Exams</option>
+                      <option value="contraception-family-planning">Contraception &amp; Family Planning</option>
+                      <option value="menopause-hormone-health">Menopause &amp; Hormone Health</option>
+                    </optgroup>
+                    <optgroup label="Pregnancy &amp; Options">
+                      <option value="fertility-preconception">Fertility &amp; Preconception</option>
+                      <option value="pregnancy-options-counselling">Pregnancy Options Counselling</option>
+                      <option value="medical-abortion-care">Medical Abortion Care</option>
+                      <option value="procedural-abortion-care">Procedure-Based Abortion Care</option>
+                    </optgroup>
+                    <optgroup label="Sexual Health">
+                      <option value="sti-screening">STI Screening &amp; Sexual Health</option>
+                    </optgroup>
+                    <optgroup label="Virtual &amp; Aftercare">
+                      <option value="post-abortion-aftercare">Post-Abortion &amp; Recovery Care</option>
+                      <option value="telehealth-consultations">Telehealth Consultations</option>
+                    </optgroup>
+                    <!-- @booking-services:end -->
+                  </select>
+                  <span class="field-error" id="b-service-error" data-error-for="service"></span>
+                </div>
+
+                <div class="form-field">
+                  <span class="field-label" id="visit-type-label">How would you like to be seen?</span>
+                  <div class="choice-grid choice-grid--2" data-choice-for="visitType" role="radiogroup" aria-labelledby="visit-type-label">
+                    <label class="choice">
+                      <input type="radio" name="visitType" value="in_clinic" checked>
+                      <span class="choice__body"><span class="choice__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-5h6v5M9 10h.01M15 10h.01M9 13.5h.01M15 13.5h.01"/></svg></span><span class="choice__text"><strong>In-clinic</strong><span>At our Jumeirah clinic</span></span></span>
+                    </label>
+                    <label class="choice">
+                      <input type="radio" name="visitType" value="telehealth">
+                      <span class="choice__body"><span class="choice__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="6" width="13" height="12" rx="3"/><path d="m15 10 5-3v10l-5-3"/></svg></span><span class="choice__text"><strong>Telehealth</strong><span>Private video appointment</span></span></span>
+                    </label>
+                  </div>
+                  <span class="field-error" data-error-for="visitType"></span>
+                </div>
+
+                <div class="booking-row">
+                  <div class="form-field js-doctor-field">
+                    <label for="b-doctor">Doctor</label>
+                    <select class="select" id="b-doctor" name="doctorId" required aria-describedby="b-doctor-hint b-doctor-error">
+                      <option value="first">Any available doctor (no preference)</option>
+                    </select>
+                    <span class="field-hint" id="b-doctor-hint">You don't need to choose a specific doctor — we'll assign any available doctor, or the clinic will arrange one if none is listed yet.</span>
+                    <span class="field-error" id="b-doctor-error" data-error-for="doctorId"></span>
+                  </div>
+                  <div class="form-field">
+                    <span class="field-label" id="patient-type-label">Are you a new or existing patient?</span>
+                    <div class="choice-grid choice-grid--2" data-choice-for="patientType" role="radiogroup" aria-labelledby="patient-type-label">
+                      <label class="choice choice--chip">
+                        <input type="radio" name="patientType" value="new" checked>
+                        <span class="choice__body"><span class="choice__text"><strong>New patient</strong></span></span>
+                      </label>
+                      <label class="choice choice--chip">
+                        <input type="radio" name="patientType" value="existing">
+                        <span class="choice__body"><span class="choice__text"><strong>Existing patient</strong></span></span>
+                      </label>
+                    </div>
+                    <span class="field-error" data-error-for="patientType"></span>
+                  </div>
+                </div>
+
+                <div class="booking-alert booking-alert--info" role="note">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+                  <div>Online booking shows the next available times. If you need urgent help, please call or <a href="https://wa.me/97145550142?text=Hello%20Caring%20Doc%2C%20I%27d%20like%20to%20ask%20about%20an%20appointment." target="_blank" rel="noopener">WhatsApp us</a>. For a medical emergency, call <strong>998</strong>.</div>
+                </div>
+              </div>
+              <div class="booking-actions">
+                <span class="booking-actions__note">Takes about 2 minutes · No referral needed</span>
+                <button class="btn btn--primary btn--lg js-next" type="button">Continue <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></button>
+              </div>
+            </section>
+
+            <!-- STEP 2 -->
+            <section class="booking-step" data-step="2" aria-labelledby="booking-title-2">
+              <div class="booking-step__head">
+                <span class="booking-step__kicker">Step 02</span>
+                <h2 id="booking-title-2" tabindex="-1">Pick a real time.</h2>
+                <p>These are live openings in our diary for your chosen service. All times are Dubai time (GMT+4).</p>
+              </div>
+              <div class="booking-fields">
+                <div class="form-status js-slot-status" role="alert" aria-live="assertive"></div>
+
+                <div class="slot-picker">
+                  <div class="slot-section">
+                    <span class="field-label" id="day-label">Choose a day</span>
+                    <div class="day-strip js-day-strip" role="group" aria-labelledby="day-label"></div>
+                    <span class="field-hint js-availability-hint" role="status">Loading available days…</span>
+                    <span class="field-error" data-error-for="slot"></span>
+                  </div>
+                  <div class="slot-section">
+                    <span class="field-label" id="time-label">Choose a time</span>
+                    <div class="js-slot-area" role="group" aria-labelledby="time-label" aria-live="polite">
+                      <div class="slot-loading"><span class="spinner" aria-hidden="true"></span><span>Checking the diary…</span></div>
+                    </div>
+                    <span class="field-hint">Times shown are for your selected service and doctor preference. You can go back to change them at any time.</span>
+                  </div>
+                </div>
+
+                <div class="booking-row">
+                  <div class="form-field">
+                    <label for="b-name">Full name</label>
+                    <input class="input" id="b-name" name="name" type="text" autocomplete="name" placeholder="Your full name" required aria-describedby="b-name-error">
+                    <span class="field-error" id="b-name-error" data-error-for="name"></span>
+                  </div>
+                  <div class="form-field">
+                    <label for="b-phone">Mobile number</label>
+                    <input class="input" id="b-phone" name="phone" type="tel" autocomplete="tel" placeholder="+971 50 123 4567" required aria-describedby="b-phone-error">
+                    <span class="field-error" id="b-phone-error" data-error-for="phone"></span>
+                  </div>
+                </div>
+
+                <div class="booking-row">
+                  <div class="form-field">
+                    <label for="b-email">Email address</label>
+                    <input class="input" id="b-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="b-email-error">
+                    <span class="field-error" id="b-email-error" data-error-for="email"></span>
+                  </div>
+                  <div class="form-field">
+                    <label for="b-contact-method">Preferred contact method</label>
+                    <select class="select" id="b-contact-method" name="contactMethod" aria-describedby="b-contact-hint">
+                      <option value="whatsapp">WhatsApp</option>
+                      <option value="email">Email</option>
+                      <option value="phone">Phone call</option>
+                    </select>
+                    <span class="field-hint" id="b-contact-hint">Used only if we need to reach you about this appointment.</span>
+                  </div>
+                </div>
+
+                <p class="field-hint">We'll only use these details to arrange your appointment. Messages are kept discreet and never include clinical information.</p>
+              </div>
+              <div class="booking-actions">
+                <button class="btn btn--outline js-prev" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 12H5"/><path d="m11 18-6-6 6-6"/></svg>Back</button>
+                <button class="btn btn--primary btn--lg js-next" type="button">Continue <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></button>
+              </div>
+            </section>
+
+            <!-- STEP 3 -->
+            <section class="booking-step" data-step="3" aria-labelledby="booking-title-3">
+              <div class="booking-step__head">
+                <span class="booking-step__kicker">Step 03</span>
+                <h2 id="booking-title-3" tabindex="-1">Review &amp; confirm.</h2>
+                <p>Check your details below. When you confirm, your appointment is booked instantly and a confirmation email is sent to you.</p>
+              </div>
+              <div class="booking-fields">
+                <div class="form-status js-booking-status" role="alert" aria-live="assertive"></div>
+
+                <div class="review-box" aria-label="Your appointment summary">
+                  <div class="review-row"><span>Service</span><strong data-summary="service" class="is-empty">Not selected yet</strong></div>
+                  <div class="review-row"><span>Doctor</span><strong data-summary="doctor" class="is-empty">Not selected yet</strong></div>
+                  <div class="review-row"><span>Visit type</span><strong data-summary="visitType" class="is-empty">Not selected yet</strong></div>
+                  <div class="review-row"><span>Date</span><strong data-summary="date" class="is-empty">Not selected yet</strong></div>
+                  <div class="review-row"><span>Time</span><strong data-summary="time" class="is-empty">Not selected yet</strong></div>
+                  <div class="review-row"><span>Patient</span><strong data-summary="patientType" class="is-empty">Not selected yet</strong></div>
+                  <div class="review-row"><span>Name</span><strong data-summary="name" class="is-empty">Not provided yet</strong></div>
+                  <div class="review-row"><span>Email</span><strong data-summary="email" class="is-empty">Not provided yet</strong></div>
+                  <div class="review-row"><span>Phone</span><strong data-summary="phone" class="is-empty">Not provided yet</strong></div>
+                  <div class="review-row"><span>Contact via</span><strong data-summary="contactMethod" class="is-empty">Not selected yet</strong></div>
+                </div>
+
+                <div class="form-field">
+                  <label for="b-notes">Anything we should know before your visit? <span class="label-optional">Optional</span></label>
+                  <textarea class="textarea" id="b-notes" name="notes" maxlength="1000" placeholder="Preferences, accessibility needs, or a brief note about what you'd like to discuss. Please don't include sensitive medical details here."></textarea>
+                </div>
+
+                <div class="form-field">
+                  <div class="turnstile-wrap" id="booking-turnstile"></div>
+                </div>
+
+                <div class="consent-stack">
+                  <label class="form-consent" for="b-consent-contact">
+                    <input type="checkbox" id="b-consent-contact" name="contactConsent" required aria-describedby="b-contactConsent-error">
+                    <span>I agree that Caring Doc may contact me about this appointment using my preferred method. <strong>Required</strong></span>
+                  </label>
+                  <span class="field-error" id="b-contactConsent-error" data-error-for="contactConsent"></span>
+                  <label class="form-consent" for="b-consent-emergency">
+                    <input type="checkbox" id="b-consent-emergency" name="emergencyAck" required aria-describedby="b-emergencyAck-error">
+                    <span>I confirm the details above are correct and understand this form is not for medical emergencies. <strong>Required</strong></span>
+                  </label>
+                  <span class="field-error" id="b-emergencyAck-error" data-error-for="emergencyAck"></span>
+                </div>
+                <p class="field-hint">By confirming this appointment you agree to our <a href="/privacy.html">Privacy Policy</a>. We never sell or share your details for marketing.</p>
+              </div>
+              <div class="booking-actions">
+                <button class="btn btn--outline js-prev" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 12H5"/><path d="m11 18-6-6 6-6"/></svg>Back</button>
+                <button class="btn btn--primary btn--lg js-booking-submit" type="submit">Confirm appointment <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></button>
+              </div>
+            </section>
+          </form>
+
+          <div class="booking-success" id="booking-success" aria-live="polite">
+            <span class="success-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12 4.5 4.5L19 7"/></svg></span>
+            <p class="eyebrow" style="justify-content:center">Appointment confirmed</p>
+            <h2 tabindex="-1">Thank you, <span data-success="firstName"></span>.</h2>
+            <p>Your appointment is <strong>confirmed</strong>: <strong data-success="service"></strong><span class="js-success-with-doctor"> with <strong data-success="doctor"></strong></span> on <strong data-success="date"></strong>, <span data-success="time"></span> (Dubai time).</p>
+            <p data-success="emailNote"></p>
+            <span class="success-ref"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12 4.5 4.5L19 7"/></svg> Reference <span data-success="ref"></span></span>
+            <div class="success-summary">
+              <div class="review-row"><span>Service</span><strong data-success="service"></strong></div>
+              <div class="review-row"><span>Doctor</span><strong data-success="doctor"></strong></div>
+              <div class="review-row"><span>Visit type</span><strong data-success="mode"></strong></div>
+              <div class="review-row"><span>Date</span><strong data-success="date"></strong></div>
+              <div class="review-row"><span>Time</span><strong data-success="time"></strong></div>
+              <div class="review-row"><span>Name</span><strong data-success="name"></strong></div>
+              <div class="review-row"><span>Email</span><strong data-success="email"></strong></div>
+              <div class="review-row"><span>Phone</span><strong data-success="phone"></strong></div>
+            </div>
+            <p class="preview-note"><strong>Need to change or cancel?</strong> Contact our care team on <a href="tel:+97145550142">+971 4 555 0142</a> or <a href="mailto:hello@caringdoc.ae">hello@caringdoc.ae</a> and quote your reference. Please don't include sensitive medical details by email.</p>
+            <div class="btn-row">
+              <a class="btn btn--primary" href="/">Back to home <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+              <button class="btn btn--outline js-booking-reset" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12a9 9 0 0 1 15-6.7L21 8M21 3v5h-5M21 12a9 9 0 0 1-15 6.7L3 16M3 21v-5h5"/></svg>Book another visit</button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="booking-summary" aria-label="Appointment summary">
+          <div class="summary-card">
+            <span class="summary-card__eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M16 3v4M8 3v4M3 10h18"/><path d="m9 15.5 2 2 4-4"/></svg>Your visit at a glance</span>
+            <h2>Appointment summary</h2>
+            <div class="summary-list">
+              <div class="summary-item"><span>Service</span><strong data-summary="service" class="is-empty">Not selected yet</strong></div>
+              <div class="summary-item"><span>Visit type</span><strong data-summary="visitType" class="is-empty">Not selected yet</strong></div>
+              <div class="summary-item"><span>Doctor</span><strong data-summary="doctor" class="is-empty">Not selected yet</strong></div>
+              <div class="summary-item"><span>Date</span><strong data-summary="date" class="is-empty">Not selected yet</strong></div>
+              <div class="summary-item"><span>Time</span><strong data-summary="time" class="is-empty">Not selected yet</strong></div>
+              <div class="summary-item"><span>Contact via</span><strong data-summary="contactMethod" class="is-empty">Not selected yet</strong></div>
+              <div class="summary-item"><span>Name</span><strong data-summary="name" class="is-empty">Not provided yet</strong></div>
+            </div>
+            <div class="summary-next">
+              <h3>What happens next</h3>
+              <ol>
+                <li>Choose a real time that is open in our diary.</li>
+                <li>Your appointment is confirmed instantly and emailed to you.</li>
+                <li>Need to change it? Contact us with your booking reference.</li>
+              </ol>
+            </div>
+          </div>
+          <div class="booking-aside-card">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><path d="M12 14.5v2.5"/></svg>
+            <div><strong>Your privacy is protected</strong>We only use these details to arrange your care. Please don't share sensitive medical information in the notes box.</div>
+          </div>
+          <div class="booking-aside-card">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+            <div><strong>Need help or same-day care?</strong>Call or WhatsApp <a href="tel:+97145550142">+971 4 555 0142</a>. For a medical emergency, call <strong>998</strong>.</div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- @site-footer:start -->
+  <!-- @site-footer:end -->
+
+
+  <!-- @site-wa:start -->
+  <!-- @site-wa:end -->
+
+  <script src="assets/vendor/jquery-3.7.1.min.js"></script>
+  <script src="assets/js/security.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/booking.js"></script>
+  <script src="assets/js/privacy.js"></script>
+</body>
+</html>

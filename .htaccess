@@ -1,0 +1,42 @@
+﻿# Caring Doc â€” Apache/LiteSpeed configuration for shared hosting (cPanel / Namecheap)
+
+Options -Indexes -MultiViews
+DirectoryIndex index.php
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Optional: force HTTPS once your SSL certificate is active. Uncomment both lines.
+  # RewriteCond %{HTTPS} !=on
+  # RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+  # Short favicon URL
+  RewriteRule ^favicon\.ico$ assets/img/favicon.svg [R=302,L]
+
+  # Block direct web access to application code, templates, database, tests, tools and dotfiles.
+  RewriteRule ^(app|views|templates|database|tests|tools|data|lib)(/|$) - [F,L]
+  RewriteRule ^(\.git|\.env)(/|$) - [F,L]
+  RewriteRule ^(config\.php|config\.example\.php|router\.php|dev\.cmd|dev\.ps1|dev\.sh|README\.md)$ - [F,L]
+
+  # Let Apache serve static assets, the admin SPA and the cron script directly.
+  RewriteRule ^assets(/|$) - [L]
+  RewriteRule ^admin(/|$) - [L]
+  RewriteRule ^cron/outbox\.php$ - [L]
+
+  # Everything else goes through the PHP front controller.
+  RewriteRule ^ index.php [QSA,L]
+</IfModule>
+
+# Protect configuration and dev files even if mod_rewrite is unavailable.
+<FilesMatch "^(config\.php|config\.example\.php|router\.php)$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>
+
+
